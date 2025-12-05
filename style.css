@@ -84,3 +84,17 @@ justify-content: center;
 #sec::after{
     content: 'SEC';
 }
+/* media queries */
+
+
+@media only screen and (max-width:805px) {
+    .container{
+        width: auto;
+        height: auto;
+    }
+    .hero{
+        width: auto;
+        height: auto;
+    }
+}
+
